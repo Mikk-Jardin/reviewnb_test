@@ -1,7 +1,6 @@
 # ---
 # jupyter:
 #   jupytext:
-#     formats: ipynb,py:percent
 #     text_representation:
 #       extension: .py
 #       format_name: percent
@@ -12,27 +11,6 @@
 #     language: python
 #     name: python3
 # ---
-
-# %% [markdown]
-# # JFC Plot Style Guide
-# ---
-# ***Author: Mikk Jardin***
-#
-# ***Date: 2026-01-22***
-
-# %% [markdown]
-# # What is this notebook for?
-#
-# This notebook is a guide on templatizing the visual styles of plots using Matplotlib and Seaborn with the goal of making the visuals of LENA Devs more consistent when presenting to JFC stakeholders.
-
-# %% [markdown]
-# The notebooks contains the following:
-# * Notebook Setup
-# * Sample Code for:
-#     * Line Plots
-#     * Histograms
-#     * Bar Plots
-#     * Scatter Plots
 
 # %% [markdown]
 # # Notebook Setup
@@ -224,7 +202,7 @@ fig, ax = plt.subplots(1, 1)
 
 sns.lineplot(_df)
 
-ax.set_title('Number of Booked Bike Shares Per Day')
+ax.set_title('Number of Booked Bike Shares Per Day of the Week')
 ax.set_ylabel('Ride Shares')
 ax.set_xlabel('Date')
 
@@ -236,7 +214,7 @@ _df = df['ride_date'].value_counts()
 fig, ax = plt.subplots(1, 1)
 
 sns.lineplot(_df,
-             color=jfc_cmap['Bright Green']) # Reference the jfc_cmap to specify the color of plot
+             color=jfc_cmap['Bright Blue']) # Reference the jfc_cmap to specify the color of plot
 
 ax.set_title('Number of Booked Bike Shares Per Day')
 ax.set_ylabel('Ride Shares')
